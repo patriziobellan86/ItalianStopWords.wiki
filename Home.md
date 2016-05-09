@@ -6,7 +6,7 @@ Classe per l'Estrazione del stopwords
 
 ### Lo Scopo:
 
-Questo progetto è mirato all'estrazione delle stopwords passato un corpus in ingresso
+Questo progetto è mirato all'estrazione delle stopwords passato un corpus in ingresso.
 per l'estrazione si è utilizzata la prima parte del corpus Paisà
 
 ### I Files:
